@@ -7,6 +7,7 @@
 > Comparing KNN, Logistic Regression, Decision Trees, and SVM on the UCI Bank Marketing Dataset
 
 GITHUB URL:
+https://github.com/pdagur/Chap-17-PracticalApp-3/blob/bc373e34cc9d7af0c989546fbc7149b1ba3355ca/Practical3-Compare_Classifiers_1.ipynb
 
 
 ---
